@@ -11,7 +11,7 @@
 [![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)]()
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/yourusername/vodka-launcher/pulls)
 [![Contributors](https://img.shields.io/github/contributors/yourusername/vodka-launcher.svg)](https://github.com/truezardfadilah/gta6-vodka-port)
-[![Stars](https://img.shields.io/github/stars/yourusername/vodka-launcher.svg?style=social)](https://github.com/truezardfadilah/gta6-vodka-port)
+[![Stars](https://img.shields.io/github/stars/truezardfadilah/gta6-vodka-port.svg?style=social)](https://github.com/truezardfadilah/gta6-vodka-port)
 
 [![Windows](https://img.shields.io/badge/Windows-10%2B-0078D6.svg?logo=windows&logoColor=white)]()
 [![Linux](https://img.shields.io/badge/Linux-Ubuntu%2020.04%2B-FCC624.svg?logo=linux&logoColor=black)]()
