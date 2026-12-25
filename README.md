@@ -10,8 +10,8 @@
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)]()
 [![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)]()
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/yourusername/vodka-launcher/pulls)
-[![Contributors](https://img.shields.io/github/contributors/yourusername/vodka-launcher.svg)](https://github.com/yourusername/vodka-launcher/graphs/contributors)
-[![Stars](https://img.shields.io/github/stars/yourusername/vodka-launcher.svg?style=social)](https://github.com/yourusername/vodka-launcher/stargazers)
+[![Contributors](https://img.shields.io/github/contributors/yourusername/vodka-launcher.svg)](https://github.com/truezardfadilah/gta6-vodka-port)
+[![Stars](https://img.shields.io/github/stars/yourusername/vodka-launcher.svg?style=social)](https://github.com/truezardfadilah/gta6-vodka-port)
 
 [![Windows](https://img.shields.io/badge/Windows-10%2B-0078D6.svg?logo=windows&logoColor=white)]()
 [![Linux](https://img.shields.io/badge/Linux-Ubuntu%2020.04%2B-FCC624.svg?logo=linux&logoColor=black)]()
@@ -20,7 +20,7 @@
 [![CMake](https://img.shields.io/badge/CMake-3.20%2B-064F8C.svg?logo=cmake&logoColor=white)]()
 [![ImGui](https://img.shields.io/badge/ImGui-Docking-FF6600.svg)]()
 
-[![Repo Size](https://img.shields.io/github/repo-size/yourusername/vodka-launcher.svg)](https://github.com/yourusername/vodka-launcher)
+[![Repo Size](https://img.shields.io/github/repo-size/yourusername/vodka-launcher.svg)](https://github.com/truezardfadilah/gta6-vodka-port)
 
 [![Code Quality](https://img.shields.io/badge/code%20quality-A-brightgreen.svg)]()
 
